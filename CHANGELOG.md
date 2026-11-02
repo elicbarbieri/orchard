@@ -25,6 +25,10 @@ and this project adheres to Rust's notion of
     `primitives::redpallas::Signature`
 - `bundle::{ActionEncoding, BundleEncoding}`, the views of the byte encodings
   implemented by both tiers
+- `Hashable::combine_pairs` for `tree::MerkleHashOrchard` (fork-only, on
+  elicbarbieri/incrementalmerkletree), equal to `Hashable::combine` per pair via
+  `combine_batch`; the `multicore` feature (now implying `std`) splits wide
+  levels across rayon tasks
 - `runtime-precomputation` feature flag, which enables `sinsemilla`'s
   `runtime-precomputation` (position-weighted tables built on first use, sized
   by `SINSEMILLA_TABLE_LIMIT` at build time)
