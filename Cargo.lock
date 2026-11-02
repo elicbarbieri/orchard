@@ -2531,8 +2531,7 @@ dependencies = [
 [[package]]
 name = "sinsemilla"
 version = "0.2.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "72744738b764bb3bb7bb5dcf71b62d19c2de8a09f850a7388f6088f244037299"
+source = "git+https://github.com/elicbarbieri/sinsemilla.git?rev=eb3e2f50ef363774169ae8f8877712689e654674#eb3e2f50ef363774169ae8f8877712689e654674"
 dependencies = [
  "group",
  "pasta_curves",
