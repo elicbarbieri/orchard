@@ -133,10 +133,10 @@ name = "merkle_crh"
 harness = false
 
 [patch.crates-io]
-# `Hashable::combine_pairs` (perf/combine-pairs-0.9); drop once released
-incrementalmerkletree = { git = "https://github.com/elicbarbieri/incrementalmerkletree.git", rev = "d5e07689456e0be0154934aa39d347a9e5f18765" }
-# `runtime-precomputation` (zcash/sinsemilla#9) + `HashDomain::hash_many_vartime`; drop once released
-sinsemilla = { git = "https://github.com/elicbarbieri/sinsemilla.git", rev = "eb3e2f50ef363774169ae8f8877712689e654674" }
+# `Hashable::combine_pairs` (zcash/incrementalmerkletree#219); drop once released
+incrementalmerkletree = { git = "https://github.com/elicbarbieri/incrementalmerkletree.git", rev = "e11bf32479c30059f94e652e390d5939831cc901" }
+# `runtime-precomputation` (zcash/sinsemilla#9) + `HashDomain::hash_many_vartime` (zcash/sinsemilla#17); drop once released
+sinsemilla = { git = "https://github.com/zingolabs/sinsemilla.git", rev = "09b92cf4e87bb3f5a803053d457f6604d1a1dce5" }
 
 [profile.release]
 debug = true
